@@ -26,7 +26,7 @@ class EvaluatorTests(unittest.TestCase):
         self.assertFalse(evaluate(c)["release_gate"])
     def test_heading_skip(self):
         c=demo()
-        c["markdown"]=c["markdown"].replace("## Procedure","### Procedure")
+        c["markdown"]=c["markdown"].replace("## Procedure","#### Procedure")
         self.assertFalse(evaluate(c)["release_gate"])
     def test_heading_in_code(self):
         c=demo(True)
