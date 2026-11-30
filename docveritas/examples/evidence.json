@@ -1,0 +1,1 @@
+{"claims":[{"document":"docs/index.md","claim":"The default timeout is 30 seconds.","source":"source/settings.py","evidence":"DEFAULT_TIMEOUT_SECONDS = 30"}]}

@@ -1,0 +1,46 @@
+test_broken_anchor (test_core.EngineTests.test_broken_anchor) ... ok
+test_broken_link (test_core.EngineTests.test_broken_link) ... ok
+test_cli_exit (test_core.EngineTests.test_cli_exit) ... ok
+test_cli_invalid_root (test_core.EngineTests.test_cli_invalid_root) ... ok
+test_does_not_execute (test_core.EngineTests.test_does_not_execute) ... ok
+test_drift (test_core.EngineTests.test_drift) ... ok
+test_duplicate_anchor (test_core.EngineTests.test_duplicate_anchor) ... ok
+test_escape (test_core.EngineTests.test_escape) ... ok
+test_external_skipped (test_core.EngineTests.test_external_skipped) ... ok
+test_fence_links_ignored (test_core.EngineTests.test_fence_links_ignored) ... ok
+test_html (test_core.EngineTests.test_html) ... ok
+test_json_invalid (test_core.EngineTests.test_json_invalid) ... ok
+test_literal_evidence (test_core.EngineTests.test_literal_evidence) ... ok
+test_no_checks (test_core.EngineTests.test_no_checks) ... ok
+test_openapi_shape (test_core.EngineTests.test_openapi_shape) ... ok
+test_python_error (test_core.EngineTests.test_python_error) ... ok
+test_retrieval (test_core.EngineTests.test_retrieval) ... ok
+test_retrieval_miss (test_core.EngineTests.test_retrieval_miss) ... ok
+test_skip_hidden (test_core.EngineTests.test_skip_hidden) ... ok
+test_symlink (test_core.EngineTests.test_symlink) ... ok
+test_unicode (test_core.EngineTests.test_unicode) ... ok
+test_valid (test_core.EngineTests.test_valid) ... ok
+test_bad_xml (test_formats.FormatsTests.test_bad_xml) ... ok
+test_binary_drift (test_formats.FormatsTests.test_binary_drift) ... ok
+test_cli_incomplete (test_formats.FormatsTests.test_cli_incomplete) ... ok
+test_cross_format_evidence (test_formats.FormatsTests.test_cross_format_evidence) ... ok
+test_dita_keyref_skipped (test_formats.FormatsTests.test_dita_keyref_skipped) ... ok
+test_dita_missing_reference (test_formats.FormatsTests.test_dita_missing_reference) ... ok
+test_dita_topic_and_map (test_formats.FormatsTests.test_dita_topic_and_map) ... ok
+test_docx_corrupt (test_formats.FormatsTests.test_docx_corrupt) ... ok
+test_docx_extraction (test_formats.FormatsTests.test_docx_extraction) ... ok
+test_docx_missing_bookmark (test_formats.FormatsTests.test_docx_missing_bookmark) ... ok
+test_docx_missing_relationship (test_formats.FormatsTests.test_docx_missing_relationship) ... ok
+test_docx_package_reference (test_formats.FormatsTests.test_docx_package_reference) ... ok
+test_duplicate_xml_id (test_formats.FormatsTests.test_duplicate_xml_id) ... ok
+test_pdf_blank_incomplete (test_formats.FormatsTests.test_pdf_blank_incomplete) ... ok
+test_pdf_invalid (test_formats.FormatsTests.test_pdf_invalid) ... ok
+test_pdf_text_retrieval (test_formats.FormatsTests.test_pdf_text_retrieval) ... ok
+test_retrieval_rejects_malformed (test_formats.FormatsTests.test_retrieval_rejects_malformed) ... ok
+test_xml_entities_blocked (test_formats.FormatsTests.test_xml_entities_blocked) ... ok
+test_xml_text_and_anchor (test_formats.FormatsTests.test_xml_text_and_anchor) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 0.042s
+
+OK

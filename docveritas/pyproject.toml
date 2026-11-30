@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docveritas"
+version = "0.2.0"
+description = "Local-first documentation verification and retrieval evaluation"
+requires-python = ">=3.10"
+dependencies = ["pypdf>=5.9,<7", "defusedxml>=0.7.1,<1"]
+readme = "README.md"
+
+[project.scripts]
+docveritas = "docveritas.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["docveritas*"]

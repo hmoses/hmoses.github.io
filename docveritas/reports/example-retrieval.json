@@ -1,0 +1,28 @@
+{
+  "method": "lexical term overlap baseline",
+  "k": 1,
+  "queries": 2,
+  "recall_at_k": 1.0,
+  "precision_at_k": 1.0,
+  "mrr_at_k": 1.0,
+  "results": [
+    {
+      "query": "default timeout seconds",
+      "retrieved": [
+        "index.md"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "precision": 1.0
+    },
+    {
+      "query": "scoped bearer token authentication",
+      "retrieved": [
+        "auth.md"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "precision": 1.0
+    }
+  ]
+}
