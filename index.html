@@ -50,7 +50,7 @@ section{padding:64px 0;border-bottom:1px solid var(--border)}.section-heading{di
 </div><p class="board-foot">How I approach knowledge engineering, not a claim of a single deployed pipeline.</p>
 </aside></div></div>
 <section id="work" class="wrap">
-<div class="section-heading"><div><span class="overline">01 / Public evidence</span><h2>Selected work</h2></div><p>Projects organized by the problems they solve. Explore live tools, technical guides, source code and evaluation examples.</p></div>
+<div class="section-heading"><div><span class="overline">01 / Selected projects</span><h2>Selected work</h2></div><p>Projects organized by the problems they solve. Explore linked public tools, guides, code and evaluation examples, alongside description-only projects.</p></div>
 <div class="filters" role="group" aria-label="Filter selected work" hidden>
 <button type="button" data-filter="all" aria-pressed="true">All work</button><button type="button" data-filter="knowledge" aria-pressed="false">Knowledge &amp; RAG</button><button type="button" data-filter="integration" aria-pressed="false">APIs &amp; agents</button><button type="button" data-filter="quality" aria-pressed="false">Docs quality</button><button type="button" data-filter="product" aria-pressed="false">Product &amp; developer UX</button>
 </div>
@@ -98,8 +98,15 @@ Follow the documented steps.
 <div class="tags"><span class="tag">MCP</span><span class="tag">API contracts</span><span class="tag">Developer onboarding</span></div>
 <div class="links"><a href="https://hmoses.github.io/poly-glot-site/mcp-integrations.html">Integration guide</a><a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hmoses%2Fpoly-glot-ai-workspace/versions/latest">Official registry record</a></div>
 </article>
+<article class="case" id="nexus" data-categories="knowledge integration quality">
+<div class="case-meta"><span class="index">04 / AI AGENT GOVERNANCE</span><span class="badge">Experimental prototype</span></div>
+<h3>Nexus: AI Agent Governance</h3>
+<p><b>What it does:</b> Nexus is an experimental programmable governance layer for AI agents. A policy gateway checks tool requests before execution, denying unauthorized actions by default and enforcing explicit permissions, permitted targets, human approvals and usage budgets. Revocable access and hash-chained audit records support oversight and traceability.</p>
+<p><b>Why it matters:</b> it demonstrates how AI-assisted engineering and knowledge workflows can separate an agent’s proposed actions from authorized execution, with documented boundaries and human accountability. It is a prototype, not a production security boundary or sandbox.</p>
+<div class="tags"><span class="tag">Agent governance</span><span class="tag">Policy enforcement</span><span class="tag">Human review</span><span class="tag">Auditability</span></div>
+</article>
 <article class="case" data-categories="quality integration">
-<div class="case-meta"><span class="index">04 / DOCS-AS-CODE</span><span class="badge source">Public source</span></div>
+<div class="case-meta"><span class="index">05 / DOCS-AS-CODE</span><span class="badge source">Public source</span></div>
 <h3>Poly-Glot GitHub App</h3>
 <p><b>Challenge:</b> changes in code can create documentation gaps before a reviewer notices.</p>
 <p><b>What I built:</b> a GitHub App that analyzes changed code, assesses documentation coverage and proposes review suggestions. Pull request feedback brings documentation quality into the engineering workflow.</p>
@@ -107,7 +114,7 @@ Follow the documented steps.
 <div class="links"><a href="https://github.com/hmoses/poly-glot-github-app">Public repository</a></div>
 </article>
 <article class="case" data-categories="integration knowledge">
-<div class="case-meta"><span class="index">05 / TOOL INTEGRATION</span><span class="badge source">Public source</span></div>
+<div class="case-meta"><span class="index">06 / TOOL INTEGRATION</span><span class="badge source">Public source</span></div>
 <h3>Google Docs &amp; Drive MCP Extension for Goose</h3>
 <p><b>Challenge:</b> an agent needs a documented way to work with documents through APIs, with explicit capabilities and access requirements.</p>
 <p><b>What I built:</b> an independent extension using Google APIs, authenticated document access and structured tool operations, with setup and usage guidance.</p>
@@ -115,7 +122,7 @@ Follow the documented steps.
 <div class="links"><a href="https://github.com/hmoses/goose-google-docs-extension">Repository &amp; README</a></div>
 </article>
 <article class="case" data-categories="knowledge integration product">
-<div class="case-meta"><span class="index">06 / MACHINE-READABLE CONTENT</span><span class="badge">Public documentation</span></div>
+<div class="case-meta"><span class="index">07 / MACHINE-READABLE CONTENT</span><span class="badge">Public documentation</span></div>
 <h3>Machine-readable product knowledge</h3>
 <p><b>Challenge:</b> product information changes across surfaces. People and AI systems need a clear, canonical source.</p>
 <p><b>What I built:</b> structured product facts, multilingual guidance, FAQs and an <code>llms.txt</code> discovery surface. The artifacts demonstrate explicit, navigable information architecture; they do not guarantee citation rankings.</p>
@@ -123,7 +130,7 @@ Follow the documented steps.
 <div class="links"><a href="https://hmoses.github.io/poly-glot-site/llms.txt">Read the machine-readable index</a><a href="https://hmoses.github.io/poly-glot-site/">Product documentation</a></div>
 </article>
 <article class="case" data-categories="product integration">
-<div class="case-meta"><span class="index">07 / PRODUCT ENGINEERING</span><span class="badge">Shipped product</span></div>
+<div class="case-meta"><span class="index">08 / PRODUCT ENGINEERING</span><span class="badge">Shipped product</span></div>
 <h3>Poly-Glot AI Workspace</h3>
 <p><b>Challenge:</b> switching between AI services makes everyday prompt creation and comparing responses cumbersome.</p>
 <p><b>What I built:</b> a multilingual Apple-platform workspace combining reusable templates, prompt handoffs, response comparison and documented integrations. Product copy, onboarding and accessible guidance are part of the engineering work.</p>
@@ -131,7 +138,7 @@ Follow the documented steps.
 <div class="links"><a href="https://hmoses.github.io/poly-glot-site/">Explore product</a><a href="https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285">App Store</a></div>
 </article>
 <article class="case" data-categories="product quality">
-<div class="case-meta"><span class="index">08 / DEVELOPER ENABLEMENT</span><span class="badge">Public guide</span></div>
+<div class="case-meta"><span class="index">09 / DEVELOPER ENABLEMENT</span><span class="badge">Public guide</span></div>
 <h3>Python for Documentation Engineers</h3>
 <p><b>Challenge:</b> technical communicators need approachable examples that connect programming concepts to their real workflows.</p>
 <p><b>What I created:</b> technical learning material organized around Python, documentation workflows and agent tooling, with examples for readers developing hands-on engineering skills.</p>
@@ -154,15 +161,15 @@ Follow the documented steps.
 <article class="context"><h3>Documentation automation · Block / Proto</h3><div class="metric">~70% faster updates</div><p>Automated documentation change analysis to reduce update time, connecting code changes, documentation maintenance and editorial review.</p></article>
 <article class="context"><h3>Operational knowledge · NVIDIA DGXC</h3><p>Created incident-management and troubleshooting guidance with engineering teams, focusing on authoritative procedures, clarity and operational reuse.</p></article>
 <article class="context"><h3>Engineering foundations · Sony, Cruise &amp; security</h3><p>Experience spanning distributed systems, controlled engineering documentation, API/security guidance and developer self-service informs the systems I design today.</p></article>
-</div><p class="context-note">Professional metrics describe the reported scope of the underlying work, not results independently reproduced by this portfolio. The public projects above provide separate inspectable evidence.</p>
+</div><p class="context-note">Professional metrics describe the reported scope of the underlying work, not results independently reproduced by this portfolio. Linked projects above provide separate inspectable evidence.</p>
 </section>
 <section id="contact" class="contact-section">
 <div class="wrap contact-grid">
 <div><span class="overline">04 / Let's connect</span><h2>Build better knowledge together.</h2><p>I’m interested in documentation engineering, developer enablement, AI content systems and knowledge architecture roles where technical depth and clear communication matter.</p></div>
-<div class="contact-box"><a href="mailto:hwmoses2@icloud.com">Email Harold ↗</a><a href="https://www.linkedin.com/in/harold-moses-ii-78aa3a3b/">LinkedIn profile ↗</a><a href="https://github.com/hmoses">GitHub profile ↗</a><small>Public work above is accessible without a repository invitation. LinkedIn may ask visitors to sign in.</small></div>
+<div class="contact-box"><a href="mailto:hwmoses2@icloud.com">Email Harold ↗</a><a href="https://www.linkedin.com/in/harold-moses-ii-78aa3a3b/">LinkedIn profile ↗</a><a href="https://github.com/hmoses">GitHub profile ↗</a><small>Linked projects are accessible without a repository invitation. Description-only projects do not expose source. LinkedIn may ask visitors to sign in.</small></div>
 </div></section>
 </main>
-<footer><div class="wrap"><span>© 2026 Harold Moses II · Selected public work</span><a href="#top">Back to top ↑</a></div></footer>
+<footer><div class="wrap"><span>© 2026 Harold Moses II · Selected work</span><a href="#top">Back to top ↑</a></div></footer>
 <script>
 (function(){
  const filters=document.querySelector('.filters'), cards=Array.from(document.querySelectorAll('.case')), buttons=Array.from(filters.querySelectorAll('button')), status=document.getElementById('filter-status');
